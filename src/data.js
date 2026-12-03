@@ -1,7 +1,7 @@
 export const projects = [
   {
     title: "Designing Visual Cues for VR - A Study on Color Contrast",
-    technologies: "Unity, Oculus Rift, C++, User Study",
+    technologies: "Unity, Oculus Rift, C#, User Study",
     summary:"Degree project on visual saliency and cue design in Virtual Reality.",
     description:
       "I developed an interactive VR environment for Oculus Rift to investigate how visual cue design affects player immersion and task performance. A controlled user study was conducted to evaluate the different cue designs. \n\n The project strengthened my skills in user-centered design, VR interaction and experimental evaluation. In addtion the project also gave me practical insight into how design choices impact player experience.",
@@ -9,7 +9,7 @@ export const projects = [
     secimage:"/Portfolio_page/XProjectHighlight.png",
     video:"/Portfolio_page/XProject.mp4",
     role: "Developer and Researcher",
-    link:"",
+    internalLink:"",
   },
   {
     title: "ClawCraft",

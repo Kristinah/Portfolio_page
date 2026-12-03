@@ -4,23 +4,30 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-      primary: '#D83A56', // Raspberry
+      primary: '#CD3752', // Raspberry
       secondary: '#E89EB8', //
       background: '#fcfae2ff', // Cream
       card: '#f8f7e9ff',
       text: '#6d6c6cff', // Light grey
-      hover: '#C9304E', // Darker raspberry
-      buttonsp:'#39be63ff',
-      hoversp:'#2da854ff',
-      textsp: '#39be63ff',
+      hover: '#B83149', // Darker raspberry
+      buttonsp:'#257c40',
+      hoversp:'#1d6334',
+      textsp: '#257c40',
       
-      
-  },
+      thesis: {
+  bg: '#fcfae2',       // samma crème
+  card: '#f8f7e9',
+  text: '#4a4a4a',     // lite mörkare grå
+  accent: '#1F5F99',   // blå, ca 6:1 mot crème
+  accentHover: '#174B7A',
+  highlight: '#DCE9F5' // gul, används bara som fyllnad med mörk text
+},}
     },
   },
   plugins: [],
 }
-///text-gray-400 bg-slate-800 previous
+/// Old raspberry #D83A56
+// text-gray-400 bg-slate-800 previous
 // alternative
 // primary: '#E30B5D', // Raspberry
 //        secondary: '#E89EB8', // Pale Pink

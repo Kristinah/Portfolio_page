@@ -1,7 +1,6 @@
 import { projects } from "../data";
-import { Link } from "react-router";
+import { Link } from "react-router-dom";
 import { useState } from "react";
-
 
 export default function Projects() {
   const [selectedProject, setSelectedProject] = useState(null);
@@ -68,11 +67,9 @@ export default function Projects() {
           onClick={() => setSelectedProject(null)}
           className="px-2 py-1 rounded hover:bg-hover hover:text-white transition"
         >
-          ✕
         </button>
       </div>
         <div className="flex-1 overflow-y-auto pr-1 flex flex-col gap-4">
-      {/* Video – full width */}
       {selectedProject.video && (
         <video
           src={selectedProject.video}
@@ -117,16 +114,27 @@ export default function Projects() {
             {selectedProject.details || selectedProject.description}
           </p>
 
-          {selectedProject.link && (
-            <a
-              href={selectedProject.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-auto inline-block text-center bg-buttonsp text-white px-4 py-2 rounded hover:bg-hoversp"
-            >
-              Web Page
-            </a>
-          )}
+          <div className="mt-auto flex flex-col gap-2">
+  {selectedProject.internalLink && (
+    <Link
+      to={selectedProject.internalLink}
+      className="inline-block text-center bg-buttonsp text-white px-4 py-2 rounded hover:bg-hoversp"
+    >
+      Read the full case study
+    </Link>
+  )}
+
+  {selectedProject.link && (
+    <a
+      href={selectedProject.link}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-block text-center bg-buttonsp text-white px-4 py-2 rounded hover:bg-hoversp"
+    >
+      Web Page
+    </a>
+  )}
+</div>
         </div>
       </div>
       </div>

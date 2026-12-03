@@ -1,4 +1,16 @@
+function goTo(e, id) {
+  e.preventDefault();
+  const scroll = () =>
+    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
 
+  const onHome = window.location.hash === "" || window.location.hash === "#/";
+  if (onHome) {
+    scroll();
+  } else {
+    window.location.hash = "#/";
+    setTimeout(scroll, 150); // vänta tills startsidan har ritats
+  }
+}
 
 export default function About() {
   return (
@@ -17,12 +29,15 @@ export default function About() {
           </p>
           <div className="flex justify-center">
             <a
-              href="#contact"
+              href="#/"
+              onClick={(e) => goTo(e, "contact")}
               className="inline-flex text-white bg-buttonsp border-0 py-2 px-6 focus:outline-none hover:bg-hoversp rounded-lg text-lg">
               Contact me
             </a>
             <a
-              href="#projects"
+              href="#/"
+              onClick={(e) => goTo(e, "projects")}
+
               className="ml-4 inline-flex bg-background border-0 py-2 px-6 focus:outline-none hover:bg-hover hover:text-white rounded-lg text-lg">
               See my past work
             </a>

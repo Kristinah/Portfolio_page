@@ -17,7 +17,7 @@ export default function Skills() {
         <div className="place-items-center mt-20">
           
         
-        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-3 md:grid-cols-3 mx-auto">
+        <ul className="grid grid-cols-1 sm:grid-cols-3 gap-x-16 gap-y-4 w-fit mx-auto">
           {/* Java */}
           <li id="Java" className="flex items-center gap-3">
             <div className="w-12 h-12 shrink-0 rounded-xl text-primary flex items-center justify-center">
@@ -59,12 +59,12 @@ export default function Skills() {
 <path fill="#9CA3AF" d="M2 1v125h125V1H2zm66.119 106.513c-1.845 3.749-5.367 6.212-9.448 7.401-6.271 1.44-12.269.619-16.731-2.059-2.986-1.832-5.318-4.652-6.901-7.901l9.52-5.83c.083.035.333.487.667 1.071 1.214 2.034 2.261 3.474 4.319 4.485 2.022.69 6.461 1.131 8.175-2.427 1.047-1.81.714-7.628.714-14.065C58.433 78.073 58.48 68 58.48 58h11.709c0 11 .06 21.418 0 32.152.025 6.58.596 12.446-2.07 17.361zm48.574-3.308c-4.07 13.922-26.762 14.374-35.83 5.176-1.916-2.165-3.117-3.296-4.26-5.795 4.819-2.772 4.819-2.772 9.508-5.485 2.547 3.915 4.902 6.068 9.139 6.949 5.748.702 11.531-1.273 10.234-7.378-1.333-4.986-11.77-6.199-18.873-11.531-7.211-4.843-8.901-16.611-2.975-23.335 1.975-2.487 5.343-4.343 8.877-5.235l3.688-.477c7.081-.143 11.507 1.727 14.756 5.355.904.916 1.642 1.904 3.022 4.045-3.772 2.404-3.76 2.381-9.163 5.879-1.154-2.486-3.069-4.046-5.093-4.724-3.142-.952-7.104.083-7.926 3.403-.285 1.023-.226 1.975.227 3.665 1.273 2.903 5.545 4.165 9.377 5.926 11.031 4.474 14.756 9.271 15.672 14.981.882 4.916-.213 8.105-.38 8.581z"></path>
 </svg>
             </div>
-            <h4 className="text-xl font-medium text-primary leading-none">Javascript</h4>
+            <h4 className="text-xl font-medium text-primary leading-none">JavaScript</h4>
           </li>
 
           {/* CSS */}
           <li id="CSS" className="flex items-center gap-3">
-            <div className="w-12 h-12 shrink-0 rounded-xl text-primary flex items-center justify-items-center">
+            <div className="w-12 h-12 shrink-0 rounded-xl text-primary flex items-center justify-center">
               
             <svg viewBox="0 0 128 128">
             <path fill="#9CA3AF" d="M8.76 1l10.055 112.883 45.118 12.58 45.244-12.626L119.24 1H8.76zm89.591 25.862l-3.347 37.605.01.203-.014.467v-.004l-2.378 26.294-.262 2.336L64 101.607v.001l-.022.019-28.311-7.888L33.75 72h13.883l.985 11.054 15.386 4.17-.004.008v-.002l15.443-4.229L81.075 65H48.792l-.277-3.043-.631-7.129L47.553 51h34.749l1.264-14H30.64l-.277-3.041-.63-7.131L29.401 23h69.281l-.331 3.862z"></path>
@@ -93,7 +93,7 @@ export default function Skills() {
             </svg>
           
             </div>
-            <h4 className="text-xl font-medium text-primary leading-none">GIT</h4>
+            <h4 className="text-xl font-medium text-primary leading-none">Git</h4>
           </li>
 
           {/* Unity */}
@@ -110,7 +110,7 @@ export default function Skills() {
 
           {/* Figma */}
           <li id="Figma" className="flex items-center gap-3">
-            <div className="w-12 h-12 shrink-0 rounded-xl text-primary flex items-center justify-items-center">
+            <div className="w-12 h-12 shrink-0 rounded-xl text-primary flex items-center justify-center">
               <svg viewBox="0 0 128 128">
 <path fill="#0acf83" d="M45.5 129c11.9 0 21.5-9.6 21.5-21.5V86H45.5C33.6 86 24 95.6 24 107.5S33.6 129 45.5 129zm0 0"></path><path fill="#a259ff" d="M24 64.5C24 52.6 33.6 43 45.5 43H67v43H45.5C33.6 86 24 76.4 24 64.5zm0 0"></path><path fill="#f24e1e" d="M24 21.5C24 9.6 33.6 0 45.5 0H67v43H45.5C33.6 43 24 33.4 24 21.5zm0 0"></path><path fill="#ff7262" d="M67 0h21.5C100.4 0 110 9.6 110 21.5S100.4 43 88.5 43H67zm0 0"></path><path fill="#1abcfe" d="M110 64.5c0 11.9-9.6 21.5-21.5 21.5S67 76.4 67 64.5 76.6 43 88.5 43 110 52.6 110 64.5zm0 0"></path>
 </svg>
@@ -123,24 +123,3 @@ export default function Skills() {
     </section>
   );
 }
-/*   <div className="flex flex-wrap lg:w-4/5 sm:mx-auto sm:mb-2 -mx-2">
-{skills.map((skill) => (
-            
-  <div key={skill.skill} className="p-2 sm:w-1/2 w-full">
-    <div className="flex-auto text-center rounded p-4 h-full items-center">
-      <span className="title-font font-medium text-white">
-        {skill.skill}
-        <div className="w-full rounded bg-blue-400">
-        
-          <div style={{width:skill.width+"%"}} className="bg-primary rounded p-0.5 text-white bg-blue-800 text-center text-xs font-medium leading-none text-primary-100">
-            {skill.level}
-          </div>
-        </div>
-      </span>
-     
-    </div>
-  </div>
-))}
-
-
-</div>*/
