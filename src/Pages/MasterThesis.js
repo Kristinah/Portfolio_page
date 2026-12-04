@@ -7,13 +7,13 @@ const GITHUB_URL = "https://github.com/Kristinah/The-Role-of-Color-Contrast/";
 const IMG = {
   hero: "/Portfolio_page/XProject-Tree-Scene.jpg",
   cues: "/Portfolio_page/thesis-fig1-2-cues.gif",
-  accuracy: "/Portfolio_page/thesis-fig4b-accuracy&completion.png",
+  accuracy: "/Portfolio_page/thesis-fig4b-accuracy-completion.png",
   time: "/Portfolio_page/thesis-fig4a-time.png",
 };
 const COLORTONES = {
-  blue: "bg-blue-400 text-thesis-text",
-  yellow: "bg-yellow-400 text-thesis-text",
-  red: "bg-red-400 text-thesis-text",
+  blue: "bg-blue-400 text-gray-900",
+  yellow: "bg-yellow-400 text-gray-900",
+  red: "bg-red-400 text-gray-900",
 };
 
 function Figure({ src, alt, caption }) {
@@ -52,7 +52,7 @@ function Section({ title, children }) {
 function Stat({ value, label, tone }) {
   return (
     <div className={`${COLORTONES[tone]} rounded-lg shadow-xl p-4 text-center`}>
-      <div className="text-3xl sm:text-4xl font-medium `${COLORTONES[tone]}">{value}</div>
+      <div className="text-3xl sm:text-4xl font-medium">{value}</div>
       <div className="text-sm mt-1">{label}</div>
     </div>
   );
@@ -102,16 +102,16 @@ export default function MasterThesis() {
             Master's thesis, KTH Royal Institute of Technology, 2026.
           </p>
           <p className="mb-4">
-            I built a VR forest and ran a controlled study with 20 participants to find
-out how the color and transparency of visual hints, such as glowing outlines
-or particles, affect how quickly people find things, and whether strong hints
-break the feeling of "being there".
+            I built a VR environment and ran a controlled study with 20 participants to find
+            out how color and opacity of visual hints (cues), such as glowing highlights
+            or particles, affect how quickly and accurately people find things and whether strong cues
+            break the feeling of "being there".
           </p>
 
           <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 mb-6 text-sm">
             <div><dt className="font-semibold">Tools</dt><dd>Unity, Meta Quest 2, Python</dd></div>
-            <div><dt className="font-semibold">Method</dt><dd>Within-subjects user study, 20 participants, 12 trials each</dd></div>
-            <div><dt className="font-semibold">Analysis</dt><dd>Repeated-measures ANOVA, Tukey post-hoc, thematic analysis</dd></div>
+            <div><dt className="font-semibold">Method</dt><dd>Within-subjects user study, 20 participants, 12 rounds each</dd></div>
+            <div><dt className="font-semibold">Analysis</dt><dd>Repeated-measures ANOVA, Tukey HSD post-hoc, thematic analysis</dd></div>
             <div><dt className="font-semibold">Role</dt><dd>Developer and researcher</dd></div>
           </dl>
 
@@ -120,10 +120,7 @@ break the feeling of "being there".
               Main finding
             </p>
             <p className="text-lg sm:text-xl leading-relaxed">
-              What matters is not which color you pick, but how much it stands
-              out from its surroundings. Clear, high-contrast cues made people
-              faster and more accurate, and did not make the experience feel
-              less real.
+              The color itself matters less than how much the cue stands out from its surroundings. Clear, high-contrast cues made people faster and more accurate, and they did not make the experience feel less real.
             </p>
           </div>
 
@@ -136,11 +133,11 @@ break the feeling of "being there".
           <Figure
             src={IMG.hero}
             alt="The virtual apple tree used in the study"
-            caption="The test scene: find the apple that carries the hint."
+            caption="The test scene: find the apple with the cue."
           />
 
           <div className="flex flex-wrap gap-3">
-            <ButtonLink href={REPORT_URL}>Read the full report</ButtonLink>
+            <ButtonLink href={REPORT_URL}>Read the full report here</ButtonLink>
             <ButtonLink href={GITHUB_URL}>Code on GitHub</ButtonLink>
           </div>
         </header>
@@ -152,14 +149,14 @@ break the feeling of "being there".
             cue that is too subtle could get missed. One that is too loud can feel fake and break immersion.
           </p>
           <p>
-            Little previous research had looked into how color contrast and transparency affect how well people perform and how present they feel in the environment.
+            Little previous research had looked into how color, cue type and opacity affect how well people perform and how present they feel in the environment. My thesis addresses this gap.
           </p>
         </Section>
 
         <Section title="Research questions">
           <ol className="list-decimal pl-5 flex flex-col gap-1">
             <li>How does cue color, varying in perceptual contrast with the environment, influence users
-ability to complete tasks efficiently and accurately in a visual search task?</li>
+            ability to complete tasks efficiently and accurately in a visual search task?</li>
             <li>How do different combinations of cue type, color and opacity impact users sense of presence?</li>
             <li>How do users perceive different cue designs in terms of realism, visibility and user experience?</li>
           </ol>
@@ -168,20 +165,18 @@ ability to complete tasks efficiently and accurately in a visual search task?</l
         <Section title="Method">
           <p>
             Participants stood in a virtual forest in front of an apple tree
-            with 12 apples, some hidden behind leaves or far away. One apple at
-            a time carried a hint, with a controller they had 5 seconds to point at it and
-            press the trigger to score a hit. Ten targets made one round. The type of hint was switched every round.
-          </p>
+            with 12 apples, some hidden behind leaves or far away. One randomly selected apple at
+            a time carried the cue. They had 5 seconds to point at it with the controller and pull the trigger to score a hit. Ten targets made one round and after each round the next condition began. </p>
           <ul className="list-disc pl-5 flex flex-col gap-1">
             <li><b>Conditions:</b> 2 cue types (highlight, particles) × 3 colors (red, yellow, blue) × 2 opacity levels = 12 rounds per person, in random order.</li>
-            <li><b>Participants:</b> 20 people aged 18–45 (9 women, 11 men), recruited through KTH courses, Meetup, Discord and posters on campus and in student housing. No VR experience needed.</li>
-            <li><b>Data:</b> time and number of errors logged automatically, a short presence questionnaire inside VR after each round, a comparison questionnaire afterwards, and finally semi-structured interviews.</li>
-            <li><b>Preparation:</b> a familiarization room for learning the controls, and two pilot studies that shaped the transparency levels.</li>
-          </ul>
-          <Figure
+            <li><b>Participants:</b> 20 people aged 18–45 (9 women, 11 men), recruited through KTH courses, Meetup, Discord and posters on campus and in student housing. No previous VR experience was needed.</li>
+            <li><b>Data:</b> completion time and number of errors, a short presence questionnaire inside VR after each round, a comparison questionnaire afterwards, and optional semi-structured interview.</li>
+            <li><b>Preparation:</b> two pilot studies shaped cue and task design. </li>
+            </ul>
+            <Figure
             src={IMG.cues}
             alt="Highlight and particle cues in red, yellow and blue"
-            caption="The two cue types in three colors with opacity levels."
+            caption="The two cue types in three colors with two opacity levels."
           />
         </Section>
 
@@ -193,16 +188,15 @@ ability to complete tasks efficiently and accurately in a visual search task?</l
             that would make the cue feel out of place and lower the sense of presence.
           </p>
           <p>
-            It did not. Several participants mentioned that it felt out of place, but it
-            gave the same sense of presence as the natural-looking colors.
+          It did not. Several participants mentioned that it felt out of place, but it didn't lower their sense of presence. In fact, it performed just as well as the yellow and red cues.
           </p>
         </Section>
 
         <Section title="How the design changed after pilot-testing">
           <p>
-            I started with four transparency levels (25%, 50%, 75% and 100%).
-            In the first pilot, testers found 25% too faint to notice and got
-            frustrated, while 50% and 75% didn't give much difference. I decided to keep 50%
+            I started with four opacity levels (25%, 50%, 75% and 100%).
+            In the first pilot, testers found that 25% was too faint to notice and got
+            frustrated, while 50% and 75% didn't give much difference in completion time and error rates. I decided to keep 50%
             and 100% for the main study, which gave a clear difference in
             visibility and kept the session short.
           </p>
@@ -210,15 +204,14 @@ ability to complete tasks efficiently and accurately in a visual search task?</l
             After the second pilot-study I adjusted how long each cue stayed active,
             ending at 5 seconds before it moved to another apple. I also built
             the familiarization room, a simple virtual room where participants
-            can practice the controllers before the real task.
+            can practice the controls before the real task.
           </p>
         </Section>
 
         <Section title="Analysis">
           <p>
             I compared time, accuracy and presence across conditions with
-            repeated-measures ANOVA and Tukey post-hoc tests, because every
-            participant tried every condition. Interviews and open answers were
+            repeated-measures ANOVA and post-hoc Tukey HSD tests. Interviews and open answers were
             analyzed with thematic analysis to find recurring themes. The
             analysis was done in Python (pandas, statsmodels).
           </p>
@@ -229,13 +222,13 @@ ability to complete tasks efficiently and accurately in a visual search task?</l
           />
         </Section>
 
-        <Section title="Results and what surprised me">
+        <Section title="Results">
           <ul className="list-disc pl-5 flex flex-col gap-1">
             <li>Blue and yellow cues were found about 9 seconds faster per round than red (roughly 34 s vs 43 s).</li>
             <li>Red highlights were correct only 34% of the time, against 85% for blue and 83% for yellow.</li>
-            <li><b>The surprise:</b> red is usually considered very eye-catching, yet it performed worst. It matched the red apples it was meant to mark.</li>
-            <li>Blue looked out of place in a forest, but gave the same sense of presence as the natural-looking colors.</li>
-            <li>When hints were hard to see, some participants simply gave up and waited for the round to end.</li>
+           < li>Red is usually considered very eye-catching, yet it performed worst: the red cue blended into the red apples it was meant to mark.</li>
+            <li>Blue looked out of place in a forest, but it did not lower participants' sense of presence, and it was among the best performers.</li>
+            <li>When cues were hard to see, some participants simply gave up and waited for the round to end.</li>
           </ul>
           <blockquote className="border-l-4 border-thesis-accent pl-4 italic mt-2">
             "I don't really care about how realistic it is. The target for me
@@ -247,8 +240,8 @@ ability to complete tasks efficiently and accurately in a visual search task?</l
 
         <Section title="What it means for design">
           <ol className="list-decimal pl-5 flex flex-col gap-2">
-            <li><b>Design for contrast against the surroundings, not for a "good" color.</b> The same cue can be very visible in one scene and vanish in another, so test it in the actual scene.</li>
-            <li><b>Favor clarity over subtlety</b> for goal-driven tasks. Faint cues led to frustration and giving up.</li>
+            <li><b>Design for contrast against the surroundings, not for a "good" color.</b> Consider the context in which the cue will be used. The same cue can be very visible in one scene and vanish in another.</li>
+            <li><b>Favor clarity over subtlety</b> for goal-driven tasks. Faint cues led to frustration and participants giving up.</li>
             <li><b>Function can outweigh realism.</b> Stylized cues did not reduce presence, since players accept glowing markers as part of a game world.</li>
           </ol>
         </Section>
@@ -264,9 +257,8 @@ ability to complete tasks efficiently and accurately in a visual search task?</l
 
         <Section title="Technical notes">
           <p>
-            Written in C# and built in Unity 2022.3 with the Meta XR SDK and free Unity Asset
-            Store assets. Each trial's results are logged as JSON with cue
-            type, color and opacity. The source code is on GitHub.
+            Written in C# and built in Unity 2022.3 with the Meta XR SDK and free assets from the Unity Asset
+            Store. The source code is on GitHub.
           </p>
           <div className="flex flex-wrap gap-3 mt-2">
             <ButtonLink href={GITHUB_URL}>Code on GitHub</ButtonLink>
